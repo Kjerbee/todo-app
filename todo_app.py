@@ -228,7 +228,7 @@ class TitleBar(QWidget):
             self.parent.move(e.globalPos() - self._drag)
 
 
-# --- Виджет иконки с градиентом (как на скриншоте) ---
+# --- Виджет иконки с градиентом ---
 class GradientIcon(QWidget):
     def __init__(self, text, color1, color2, size=36, parent=None):
         super().__init__(parent)
